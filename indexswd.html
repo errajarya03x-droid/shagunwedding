@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shagun Wedding Planner | Wedding Planner in Patna, Bihar</title>
+<meta name="description" content="Shagun Wedding Planner plans and decorates weddings across Patna and Bihar: decor, coordination, catering and destination weddings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Hind:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#3B0A1C;--wine2:#5A1530;--gold:#D9A441;--rose:#F7ECEC;--ink:#2A1018;--mute:#6B5560;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hind',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Gilda Display',Georgia,serif;font-weight:400;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;background:rgba(59,10,28,.92);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Gilda Display',serif;color:var(--white);font-size:21px;text-decoration:none}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav ul a{color:#f3dfe3;text-decoration:none;font-size:15px;font-weight:500}
+nav ul a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:var(--wine);padding:13px 28px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font:600 16px 'Hind',sans-serif}
+.btn:hover{background:#e9b955}
+.btn.ghost{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+/* photo slots: client photos placed in /images override the Unsplash stock photos (free licence) used as temporary placeholders */
+.ph{background-color:var(--wine2);background-size:cover;background-position:center;position:relative}
+/* hero */
+.hero{min-height:100vh;display:grid;align-items:end;color:var(--white);padding:120px 0 64px;
+background-image:linear-gradient(180deg,rgba(59,10,28,.55),rgba(59,10,28,.9)),url(images/hero.jpg),url(https://images.unsplash.com/photo-1744805624954-a6686543c3ff?auto=format&fit=crop&w=1800&q=75),linear-gradient(135deg,#5A1530,#3B0A1C 60%,#7a2a2a);background-size:cover;background-position:center}
+.hero .dev{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(88px,22vw,230px);line-height:.95;color:var(--gold);letter-spacing:-2px}
+.hero h1{font-size:clamp(26px,4.2vw,46px);max-width:19ch;margin:10px 0 18px}
+.hero p{max-width:50ch;color:#ecd6da;margin-bottom:30px}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+.badge{display:inline-flex;gap:10px;align-items:center;margin-top:34px;font-size:15px;color:#ecd6da}
+.badge b{color:var(--gold);font-size:22px;font-family:'Gilda Display',serif;font-weight:400}
+/* sections */
+section{padding:92px 0}
+.light{background:var(--rose)}
+h2{font-size:clamp(30px,4vw,44px);color:var(--wine);margin-bottom:14px}
+.lead{max-width:60ch;color:var(--mute);margin-bottom:44px}
+/* about */
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.about .ph{aspect-ratio:4/5;border-radius:200px 200px 14px 14px;background-image:url(images/about.jpg),url(https://images.unsplash.com/photo-1587271636175-90d58cdad458?auto=format&fit=crop&w=900&q=75),linear-gradient(160deg,#7a2a2a,#3B0A1C)}
+.about p+p{margin-top:14px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border-top:1px solid #dcc7cb}
+.svc div{padding:30px 26px 30px 0;border-bottom:1px solid #dcc7cb}
+.svc h3{font-size:23px;color:var(--wine);margin-bottom:8px}
+.svc p{color:var(--mute);font-size:16px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px}
+.gal .ph{border-radius:8px}
+.gal .a{grid-column:span 2;grid-row:span 2}
+.gal .b{grid-row:span 2}
+.gal .c{grid-column:span 2}
+.g1{background-image:url(images/gallery-1.jpg),url(https://images.unsplash.com/photo-1745573673416-66e829644ae9?auto=format&fit=crop&w=1000&q=75),linear-gradient(135deg,#7a2a2a,#3B0A1C)}
+.g2{background-image:url(images/gallery-2.jpg),url(https://images.unsplash.com/photo-1744891470493-44321ef136a2?auto=format&fit=crop&w=1000&q=75),linear-gradient(135deg,#8a5a1c,#5A1530)}
+.g3{background-image:url(images/gallery-3.jpg),url(https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?auto=format&fit=crop&w=1000&q=75),linear-gradient(135deg,#5A1530,#2a0714)}
+.g4{background-image:url(images/gallery-4.jpg),url(https://images.unsplash.com/photo-1772127822525-7eda37383b9f?auto=format&fit=crop&w=1000&q=75),linear-gradient(135deg,#a0732a,#5A1530)}
+.g5{background-image:url(images/gallery-5.jpg),url(https://images.unsplash.com/photo-1772127822562-a898d9f5733c?auto=format&fit=crop&w=1000&q=75),linear-gradient(135deg,#3B0A1C,#7a2a2a)}
+.g6{background-image:url(images/gallery-6.jpg),url(https://images.unsplash.com/photo-1744804298431-57953e4eaba0?auto=format&fit=crop&w=1000&q=75),linear-gradient(135deg,#6a2038,#8a5a1c)}
+.note{margin-top:14px;font-size:14px;color:var(--mute)}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.rv blockquote{background:var(--white);padding:30px;border-radius:4px;border-left:4px solid var(--gold)}
+.rv blockquote p{font-family:'Gilda Display',serif;font-size:21px;color:var(--wine);line-height:1.4}
+.rv footer{margin-top:16px;font-size:14px;color:var(--mute)}
+.stars{color:var(--gold);letter-spacing:2px;margin-bottom:10px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px;counter-reset:s}
+.steps div{counter-increment:s;padding-top:18px;border-top:2px solid var(--gold)}
+.steps div::before{content:counter(s);font-family:'Gilda Display',serif;font-size:34px;color:var(--gold)}
+.steps h3{font-size:21px;color:var(--wine);margin:2px 0 6px}
+.steps p{color:var(--mute);font-size:16px}
+/* contact */
+.contact{background:var(--wine);color:var(--white)}
+.contact h2{color:var(--white)}
+.contact .lead{color:#dcc3c8}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+form{display:grid;gap:14px}
+label{font-size:14px;color:#dcc3c8}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:6px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07);color:var(--white);font:16px 'Hind',sans-serif;margin-top:4px}
+select option{color:#000}
+input::placeholder,textarea::placeholder{color:#b99aa2}
+.info p{margin-bottom:12px}
+.info a{color:var(--gold)}
+footer.site{background:#25060f;color:#b99aa2;text-align:center;padding:26px 0;font-size:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#25D366;color:#fff;padding:13px 20px;border-radius:999px;font-weight:600;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media(max-width:820px){
+nav ul{display:none}
+.about,.cgrid{grid-template-columns:1fr}
+.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+.gal .a{grid-column:span 2}
+section{padding:68px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Shagun <span>Wedding Planner</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn" href="#contact" style="padding:9px 20px;font-size:15px">Plan my wedding</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="dev" lang="hi" aria-hidden="true">शगुन</div>
+    <h1>Weddings in Patna, planned from the first idea to the last vidaai.</h1>
+    <p>Decor, coordination and catering handled by one team that works across Bihar. You enjoy the celebration; we run the day.</p>
+    <div class="row">
+      <a class="btn" href="#contact">Book a free consultation</a>
+      <a class="btn ghost" href="#gallery">See our work</a>
+    </div>
+    <div class="badge"><b>5.0</b> rating from couples and families on WedMeGood</div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>A wedding planner Patna families call first</h2>
+      <p>Shagun Wedding Planner is based in Rukanpura, Patna. We plan weddings for families in the city and across Bihar, from intimate functions to large celebrations.</p>
+      <p>Our team does the ideation, the decor and the coordination itself, with in-house and outside decorators when a theme needs them. One point of contact, one plan, no last-minute surprises.</p>
+      <p style="margin-top:24px"><a class="btn" href="#contact" style="background:var(--wine);color:var(--white)">Talk to our team</a></p>
+    </div>
+    <div class="ph" role="img" aria-label="Floral wedding canopy"></div>
+  </div>
+</section>
+
+<section id="services" class="light">
+  <div class="wrap">
+    <h2>What we take care of</h2>
+    <p class="lead">Pick one service or hand us the whole wedding.</p>
+    <div class="svc">
+      <div><h3>Wedding decor</h3><p>Mandap, stage, entrance and table styling by our in-house team and trusted outside decorators.</p></div>
+      <div><h3>Ideation and execution</h3><p>We turn your theme, colours and family traditions into a plan and then build it on the day.</p></div>
+      <div><h3>Coordination</h3><p>Vendors, timings, guests and rituals managed so the family can stay with the guests.</p></div>
+      <div><h3>Catering</h3><p>Food arranged for every function, matched to your guest list and menu.</p></div>
+      <div><h3>Destination weddings</h3><p>We coordinate with the couple from Patna and manage the planning at the destination.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2>Wedding styles and decor</h2>
+    <p class="lead">A look at the kind of celebrations we plan.</p>
+    <div class="gal">
+      <div class="ph a g1" role="img" aria-label="Decorated wedding stage"></div>
+      <div class="ph g2" role="img" aria-label="Outdoor event in colourful tents"></div>
+      <div class="ph b g3" role="img" aria-label="Ritual under a floral canopy"></div>
+      <div class="ph g4" role="img" aria-label="Reception canopy and tables"></div>
+      <div class="ph c g5" role="img" aria-label="Ceremony seating setup"></div>
+      <div class="ph g6" role="img" aria-label="Floral arch with confetti"></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="light">
+  <div class="wrap">
+    <h2>What families say</h2>
+    <p class="lead">Read what couples and families wrote on the pages below.</p>
+    <div class="rv">
+      <blockquote><div class="stars" aria-label="5 stars">★★★★★</div><p>Rated 5.0 on WedMeGood</p><footer><a href="https://www.wedmegood.com/profile/Shagun-Wedding-Planner-4444011" target="_blank" rel="noopener">Read the reviews on WedMeGood</a></footer></blockquote>
+      <blockquote><p>Reviews on Google Maps</p><footer><a href="https://maps.app.goo.gl/yAhw2nZxRn5D1Qtr8" target="_blank" rel="noopener">Read the reviews on Google</a></footer></blockquote>
+      <!-- ADD REAL REVIEWS HERE: paste the exact text and the reviewer's name from WedMeGood or Google, for example:
+      <blockquote><div class="stars">★★★★★</div><p>EXACT REVIEW TEXT</p><footer>Reviewer name, via Google</footer></blockquote> -->
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>How planning works</h2>
+    <p class="lead">Four steps, and you always know what is next.</p>
+    <div class="steps">
+      <div><h3>We talk</h3><p>Share your dates, budget and ideas on a call or at our office.</p></div>
+      <div><h3>We plan</h3><p>You get a theme, a decor plan and a function-wise schedule.</p></div>
+      <div><h3>We prepare</h3><p>Vendors, decor and food are booked and checked before the day.</p></div>
+      <div><h3>We run the day</h3><p>Our team is on the ground so every ritual starts on time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Tell us about your wedding</h2>
+      <p class="lead">Send the details and we will reply on WhatsApp.</p>
+      <form id="f">
+        <label>Your name<input name="n" required placeholder="Full name"></label>
+        <label>Wedding date<input name="d" type="date"></label>
+        <label>Event<select name="e"><option>Wedding</option><option>Engagement</option><option>Sangeet / Haldi</option><option>Destination wedding</option><option>Other</option></select></label>
+        <label>Message<textarea name="m" rows="3" placeholder="Guests, city, ideas"></textarea></label>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+    <div class="info">
+      <h2 style="font-size:28px">Visit or call</h2>
+      <p>Rukanpura, Gardanibagh, Patna, Bihar</p>
+      <p>Phone: <a href="tel:+918862986278">+91 88629 86278</a></p>
+      <p><a href="https://maps.app.goo.gl/yAhw2nZxRn5D1Qtr8" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+  </div>
+</section>
+
+<footer class="site">© <span id="y"></span> Shagun Wedding Planner, Patna</footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener">WhatsApp us</a>
+
+<script>
+// Client WhatsApp number (country code, no + or spaces)
+var NUM="918862986278";
+document.getElementById('y').textContent=new Date().getFullYear();
+document.getElementById('wa').href="https://wa.me/"+NUM+"?text="+encodeURIComponent("Hello Shagun Wedding Planner, I want to plan a wedding.");
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target,t="Hello Shagun Wedding Planner.\nName: "+f.n.value+"\nDate: "+(f.d.value||"not fixed")+"\nEvent: "+f.e.value+"\nMessage: "+f.m.value;
+  window.open("https://wa.me/"+NUM+"?text="+encodeURIComponent(t),"_blank");
+});
+</script>
+</body>
+</html>
